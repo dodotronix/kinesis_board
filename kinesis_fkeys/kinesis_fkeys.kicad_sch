@@ -1,5 +1,5 @@
 (kicad_sch
-	(version 20250114)
+	(version 20250610)
 	(generator "eeschema")
 	(generator_version "9.99")
 	(uuid "06886ccb-17ec-482e-a853-bf4276494c0a")
@@ -18,7 +18,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "106b8080-7c92-4036-9b29-d3ff48894255")
 		(property "Sheetname" "right_fkeys"
@@ -48,6 +48,48 @@
 		)
 	)
 	(sheet
+		(at 115.57 43.18)
+		(size 53.34 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "32119234-b287-4a52-aaee-0705e1c00b09")
+		(property "Sheetname" "pin_reducer"
+			(at 115.57 42.4684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pin_reducer.kicad_sch"
+			(at 115.57 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "kinesis_fkeys"
+				(path "/06886ccb-17ec-482e-a853-bf4276494c0a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 184.15 41.91)
 		(size 66.04 88.9)
 		(exclude_from_sim no)
@@ -60,7 +102,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d08dcb93-9608-43f8-96f0-931b8e1132a9")
 		(property "Sheetname" "left_fkeys"
