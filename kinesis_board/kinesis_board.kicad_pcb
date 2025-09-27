@@ -1,5 +1,5 @@
 (kicad_pcb
-	(version 20241229)
+	(version 20250513)
 	(generator "pcbnew")
 	(generator_version "9.99")
 	(general
@@ -85,7 +85,20 @@
 		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
-		(tenting front back)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
 		(grid_origin 136.102944 90.809143)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_57555555)
@@ -95,15 +108,12 @@
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
-			(dashed_line_dash_ratio 12.000000)
-			(dashed_line_gap_ratio 3.000000)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
 			(svgprecision 4)
 			(plotframeref no)
 			(mode 1)
 			(useauxorigin no)
-			(hpglpennumber 1)
-			(hpglpenspeed 20)
-			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
 			(pdf_metadata yes)
@@ -209,26 +219,6 @@
 	(net 79 "Net-(Q1-G)")
 	(net 80 "Net-(Q1-S)")
 	(net 81 "Net-(R12-Pad2)")
-	(net 82 "/pin_reducer_thumb_right/COL_6")
-	(net 83 "/pin_reducer_thumb_right/COL_5")
-	(net 84 "/pin_reducer_thumb_right/ROW_8")
-	(net 85 "/pin_reducer_thumb_right/ROW_7")
-	(net 86 "/pin_reducer_thumb_right/ROW_6")
-	(net 87 "/pin_reducer_thumb_right/ROW_9")
-	(net 88 "unconnected-(J14-Pin_10-Pad10)")
-	(net 89 "unconnected-(J14-Pin_9-Pad9)")
-	(net 90 "unconnected-(J14-Pin_2-Pad2)")
-	(net 91 "unconnected-(J14-Pin_1-Pad1)")
-	(net 92 "/pin_reducer_thumb_left/ROW_2")
-	(net 93 "/pin_reducer_thumb_left/ROW_5")
-	(net 94 "/pin_reducer_thumb_left/ROW_4")
-	(net 95 "/pin_reducer_thumb_left/COL_6")
-	(net 96 "/pin_reducer_thumb_left/COL_5")
-	(net 97 "/pin_reducer_thumb_left/ROW_3")
-	(net 98 "unconnected-(J16-Pin_7-Pad7)")
-	(net 99 "unconnected-(J16-Pin_6-Pad6)")
-	(net 100 "unconnected-(J16-Pin_9-Pad9)")
-	(net 101 "unconnected-(J16-Pin_10-Pad10)")
 	(footprint "dodo_conn:Molex-39-53-2135"
 		(layer "F.Cu")
 		(uuid "0275effc-4bb3-42f0-a107-1b6cd22550c9")
@@ -322,6 +312,7 @@
 		(path "/5d6c8035-87c4-4742-a728-7bb70ff24aea")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.220001 -1.22)
 			(end 17.72 -1.219728)
@@ -511,6 +502,10 @@
 			(net 19 "/COL_0")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "7b1b4a47-dd40-4816-8743-966770caa257")
 		)
 		(pad "2" thru_hole circle
@@ -522,6 +517,10 @@
 			(net 9 "/ROW_ESC")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c3e0e67b-006c-4d1f-80c8-1a735a329387")
 		)
 		(pad "3" thru_hole circle
@@ -533,6 +532,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "805d3828-a15d-40df-828e-47f503acd42e")
 		)
 		(pad "4" thru_hole circle
@@ -544,6 +547,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "fdb05428-0830-4c3b-b406-dc4cb9899c10")
 		)
 		(pad "5" thru_hole circle
@@ -555,6 +562,10 @@
 			(net 17 "/COL_2")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "187d0cc9-b7b5-45a5-83dc-44df659f927b")
 		)
 		(pad "6" thru_hole circle
@@ -566,6 +577,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "8aa972f0-23e2-42c1-b50b-e99f30f51e84")
 		)
 		(pad "7" thru_hole circle
@@ -577,6 +592,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "96ed98b8-a632-4fef-8897-d03f422ee4b9")
 		)
 		(pad "8" thru_hole circle
@@ -588,6 +607,10 @@
 			(net 18 "/COL_1")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "5a4c2e02-9cf6-4785-a88f-9754d5054256")
 		)
 		(pad "9" thru_hole circle
@@ -599,6 +622,10 @@
 			(net 64 "unconnected-(J9-Pin_9-Pad9)")
 			(pinfunction "Pin_9")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9501847a-343a-47c2-80d9-c998f1143f90")
 		)
 		(pad "10" thru_hole circle
@@ -610,6 +637,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_10")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c82217cf-91a2-453b-aa54-5cd6371ee15a")
 		)
 		(pad "11" thru_hole circle
@@ -621,6 +652,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_11")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "5f280a01-a94e-4d2f-acc0-ada7818efe49")
 		)
 		(pad "12" thru_hole circle
@@ -632,6 +667,10 @@
 			(net 65 "unconnected-(J9-Pin_12-Pad12)")
 			(pinfunction "Pin_12")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c4d4e5b9-2f2c-439d-955d-e369a13bc09c")
 		)
 		(pad "13" thru_hole circle
@@ -643,6 +682,10 @@
 			(net 63 "unconnected-(J9-Pin_13-Pad13)")
 			(pinfunction "Pin_13")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "75d93948-3485-4ec4-a97e-cffa8dabac14")
 		)
 		(embedded_fonts no)
@@ -704,6 +747,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b8316a48-4ab8-482a-b7da-994a23bc652f")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -744,6 +788,10 @@
 			(net 59 "Net-(J8-Pin_22)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "74def3ba-e80e-46da-8d1d-e41777e0e4af")
 		)
 		(embedded_fonts no)
@@ -805,6 +853,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/ef7530cb-ba07-46b6-85e1-75eb23e7b5d4")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -845,6 +894,10 @@
 			(net 52 "Net-(J7-Pin_23)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e33b6c62-53c5-4b88-9664-9bbd568cecf6")
 		)
 		(embedded_fonts no)
@@ -906,6 +959,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/b2fdf04c-c72c-4b4d-b0b2-954419cdf4c8")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -946,6 +1000,10 @@
 			(net 61 "Net-(J8-Pin_24)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c566b739-650e-48bf-96fb-eb12b8e80fa4")
 		)
 		(embedded_fonts no)
@@ -1007,6 +1065,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1757d17f-a04a-42f8-ba93-60c72e87551f")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -1047,318 +1106,13 @@
 			(net 58 "Net-(J8-Pin_21)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ca6482b9-8e18-4294-b2dd-049981ab2ce9")
 		)
 		(embedded_fonts no)
-	)
-	(footprint "dodo_conn:84953-6"
-		(layer "F.Cu")
-		(uuid "26336dd3-bd71-4252-80dc-ec6e0a030848")
-		(at 170.802944 54.209143 -90)
-		(property "Reference" "J13"
-			(at 0.34 -1.77 270)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5de80453-4c53-407f-8600-455348cde537")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-			)
-		)
-		(property "Value" "REDUCER_THUMB_RIGHT_6Pins"
-			(at 0.34 -0.27 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59ab0cd1-f9c6-4d0d-9a0d-88ca3993d676")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "466cd3c3-5922-4052-a527-e958ff5c030d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0.34 -1.27 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "263050dc-036a-4030-8aaf-c14de4bf8180")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/3fe04173-e054-430e-b078-6a720d492cdb/8689d93d-bbcf-4a99-acce-700f934692ae")
-		(sheetname "pin_reducer_thumb_right")
-		(sheetfile "pin_reducer_thumb_right.kicad_sch")
-		(attr smd)
-		(fp_line
-			(start -6.96 3.9)
-			(end 6.96 3.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "38876260-a413-4b02-8674-4ff525a5a569")
-		)
-		(fp_line
-			(start 6.96 3.9)
-			(end 6.96 2.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "70768f00-1b39-427f-ac36-949bda2dd1ca")
-		)
-		(fp_line
-			(start -6.96 2.5)
-			(end -6.96 3.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "02e552e6-28a2-46a6-8599-b6d0eef69e2d")
-		)
-		(fp_line
-			(start -2.6 -3.8)
-			(end -2.6 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3001c9ee-5497-401c-bd65-f97dd6408ba4")
-		)
-		(fp_line
-			(start -2.4 -3.8)
-			(end -2.4 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b9ac3c6a-2645-48ec-8101-660c8cf08f7c")
-		)
-		(fp_arc
-			(start -2.6 -3.8)
-			(mid -2.5 -3.9)
-			(end -2.4 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9bf33599-342f-4373-95f8-28fea88bc19b")
-		)
-		(fp_arc
-			(start -2.4 -3.8)
-			(mid -2.5 -3.7)
-			(end -2.6 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "42395cd3-6060-4f07-97e8-ea2aecfa4b53")
-		)
-		(fp_line
-			(start -7.96 4.9)
-			(end -7.96 -4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "11271062-20c6-4c3d-b35e-66d3d684ee5c")
-		)
-		(fp_line
-			(start 7.96 4.9)
-			(end -7.96 4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "a98b12b2-94d4-4a47-ad23-875d8d77b398")
-		)
-		(fp_line
-			(start -7.96 -4.9)
-			(end 7.96 -4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6ae27b8f-b893-45d5-b34d-2e16a8e06b8e")
-		)
-		(fp_line
-			(start 7.96 -4.9)
-			(end 7.96 4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "1e77be31-3c55-4a67-a2c0-50fbbf59039a")
-		)
-		(fp_line
-			(start -6.96 3.9)
-			(end -6.96 -1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "56fecc6b-258d-4424-9aa7-bc5a07107924")
-		)
-		(fp_line
-			(start 6.96 3.9)
-			(end -6.96 3.9)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "9ff679c3-b9ac-4f8b-b334-75ec2d8fc1f0")
-		)
-		(fp_line
-			(start -6.96 -1.5)
-			(end 6.96 -1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "9bd23658-a94a-4a39-b73e-2e18eb9022aa")
-		)
-		(fp_line
-			(start 6.96 -1.5)
-			(end 6.96 3.9)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "d4ac157e-28d4-4e4a-bf3d-0285a571da7e")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "7b8823af-b0d8-440d-8eb3-7cc86ad06112")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pad "1" smd rect
-			(at -2.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 86 "/pin_reducer_thumb_right/ROW_6")
-			(pinfunction "Pin_1")
-			(pintype "passive")
-			(uuid "c803e726-fd86-4a01-bc09-4d4ddf05d40e")
-		)
-		(pad "2" smd rect
-			(at -1.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 85 "/pin_reducer_thumb_right/ROW_7")
-			(pinfunction "Pin_2")
-			(pintype "passive")
-			(uuid "b719266a-9e1e-4828-8499-d04f76ec6a76")
-		)
-		(pad "3" smd rect
-			(at -0.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 84 "/pin_reducer_thumb_right/ROW_8")
-			(pinfunction "Pin_3")
-			(pintype "passive")
-			(uuid "5c61c0bf-7f07-4427-aad0-05820a454cc9")
-		)
-		(pad "4" smd rect
-			(at 0.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 87 "/pin_reducer_thumb_right/ROW_9")
-			(pinfunction "Pin_4")
-			(pintype "passive")
-			(uuid "cabc45d8-0186-42dc-9419-cf21a0e2e546")
-		)
-		(pad "5" smd rect
-			(at 1.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 82 "/pin_reducer_thumb_right/COL_6")
-			(pinfunction "Pin_5")
-			(pintype "passive")
-			(uuid "2bf53683-2088-47cc-9863-f2bc6757ae59")
-		)
-		(pad "6" smd rect
-			(at 2.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 83 "/pin_reducer_thumb_right/COL_5")
-			(pinfunction "Pin_6")
-			(pintype "passive")
-			(uuid "3118feb8-eea7-4888-b2de-f87a3117e594")
-		)
-		(pad "7" smd rect
-			(at -5.49 0.3 270)
-			(size 2.68 3.6)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 3 "GND")
-			(pinfunction "Pin_7")
-			(pintype "passive")
-			(uuid "79212f7d-2e1f-4c40-9555-65f1943ab785")
-		)
-		(pad "8" smd rect
-			(at 5.49 0.3 270)
-			(size 2.68 3.6)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 3 "GND")
-			(pinfunction "Pin_8")
-			(pintype "passive")
-			(uuid "bc58f715-4d81-46e4-9d28-1b8369cb7178")
-		)
-		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/conn_mod/84953-6.stp"
-			(offset
-				(xyz 0 -2.5 1)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -90 0 0)
-			)
-		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
@@ -1417,6 +1171,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/51086768-15ae-4578-966f-29fca5299c36")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -1457,6 +1212,10 @@
 			(net 72 "Net-(J7-Pin_16)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "1f925f81-0087-4a9a-a3fa-7187fd843ecd")
 		)
 		(embedded_fonts no)
@@ -1554,6 +1313,7 @@
 		(path "/614146e0-34f4-481a-854a-8fcff3f13ab8")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 17.72 2.850164)
 			(end 17.72 -1.219728)
@@ -1743,6 +1503,10 @@
 			(net 4 "unconnected-(J1-Pin_1-Pad1)")
 			(pinfunction "Pin_1")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d2099a65-3578-48a6-9d83-4ffdee34da0a")
 		)
 		(pad "2" thru_hole circle
@@ -1754,6 +1518,10 @@
 			(net 2 "unconnected-(J1-Pin_2-Pad2)")
 			(pinfunction "Pin_2")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "93318e4b-9dba-47eb-835b-7156487087c2")
 		)
 		(pad "3" thru_hole circle
@@ -1765,6 +1533,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "97a869b7-dd0e-42c0-a5a9-608df88a375b")
 		)
 		(pad "4" thru_hole circle
@@ -1776,6 +1548,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ea7402e0-4daf-4f84-bf72-04a61af8516a")
 		)
 		(pad "5" thru_hole circle
@@ -1787,6 +1563,10 @@
 			(net 7 "/COL_4")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "7b717740-5b37-4b44-95af-07c41f3e5f9c")
 		)
 		(pad "6" thru_hole circle
@@ -1798,6 +1578,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "db811254-a812-4e23-bd94-0c6616180c31")
 		)
 		(pad "7" thru_hole circle
@@ -1809,6 +1593,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "920c266e-e478-4cfe-8eb3-35a15f94e184")
 		)
 		(pad "8" thru_hole circle
@@ -1820,6 +1608,10 @@
 			(net 8 "/COL_3")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "671df8e8-a5c9-481f-a2b2-89b1faa2f7cf")
 		)
 		(pad "9" thru_hole circle
@@ -1831,6 +1623,10 @@
 			(net 9 "/ROW_ESC")
 			(pinfunction "Pin_9")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "4963bf73-f178-4104-a352-330dfd6a828e")
 		)
 		(pad "10" thru_hole circle
@@ -1842,6 +1638,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_10")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "328f1221-053b-4ef1-94cc-4c68fecfcecc")
 		)
 		(pad "11" thru_hole circle
@@ -1853,6 +1653,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_11")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "7879afc4-613a-42a2-8fa3-e8165c02b795")
 		)
 		(pad "12" thru_hole circle
@@ -1864,6 +1668,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_12")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "83033910-c72f-403f-b1db-180af4663f7a")
 		)
 		(pad "13" thru_hole circle
@@ -1875,6 +1683,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_13")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "bdebeb01-f337-43ea-94a6-2eb11ef8bb13")
 		)
 		(embedded_fonts no)
@@ -1936,6 +1748,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/ec56f4ba-a0c1-4cde-a89c-300f136adfa4")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -1976,6 +1789,10 @@
 			(net 50 "Net-(J7-Pin_21)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "6c69be56-b2b6-4cfd-a527-a08369c57439")
 		)
 		(embedded_fonts no)
@@ -2040,6 +1857,7 @@
 		(path "/36633346-9234-4651-a260-2cc7cf0c93e5")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.96 2.5)
 			(end -6.96 3.9)
@@ -2210,6 +2028,10 @@
 			(net 9 "/ROW_ESC")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "38178e01-ec20-49db-8e33-22fbc079c2ff")
 		)
 		(pad "2" smd rect
@@ -2219,6 +2041,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "63f29e0d-3590-43be-bfe9-49f79259fdc7")
 		)
 		(pad "3" smd rect
@@ -2228,6 +2054,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "68ffb720-de21-4185-8651-86ab34e1e0a1")
 		)
 		(pad "4" smd rect
@@ -2237,6 +2067,10 @@
 			(net 19 "/COL_0")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f4a5cd81-8542-458a-a220-22581c09c8bc")
 		)
 		(pad "5" smd rect
@@ -2246,6 +2080,10 @@
 			(net 18 "/COL_1")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "55d63844-b3dc-46ce-8a15-6a22671d2713")
 		)
 		(pad "6" smd rect
@@ -2255,6 +2093,10 @@
 			(net 17 "/COL_2")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9c8bb199-d89f-4003-aee1-ecb8fdbf0d62")
 		)
 		(pad "7" smd rect
@@ -2264,6 +2106,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ff5d87d9-9a98-467d-98e6-0575959f87d1")
 		)
 		(pad "8" smd rect
@@ -2273,6 +2119,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9a32f312-f26c-47a7-bbf5-dc3376d6f572")
 		)
 		(embedded_fonts no)
@@ -2346,6 +2196,7 @@
 		(path "/e9118b60-c466-44c4-8f92-99033d10ffe1")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
 			(end 0 -1.33)
@@ -2516,6 +2367,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ca878e90-fd18-4383-b990-34aa89dc484e")
 		)
 		(pad "2" thru_hole oval
@@ -2527,6 +2382,10 @@
 			(net 21 "/ROW_0")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "7d58f136-6dd4-4c3a-ad48-cf80dbf290a9")
 		)
 		(pad "3" thru_hole oval
@@ -2538,6 +2397,10 @@
 			(net 20 "/ROW_9")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "87864948-9756-415c-88c1-6532890aede9")
 		)
 		(pad "4" thru_hole oval
@@ -2549,6 +2412,10 @@
 			(net 15 "/ROW_MIN")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "475090ee-5b54-4418-8bca-1192cc6e9115")
 		)
 		(pad "5" thru_hole oval
@@ -2560,6 +2427,10 @@
 			(net 13 "/ROW_7")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0f997f4d-421e-4867-83fe-ddfb56014038")
 		)
 		(pad "6" thru_hole oval
@@ -2571,6 +2442,10 @@
 			(net 12 "/ROW_8")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9b0fc0d1-2c41-4a64-a203-10b4862bb11c")
 		)
 		(pad "7" thru_hole oval
@@ -2582,6 +2457,10 @@
 			(net 11 "/ROW_6")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "503b294b-09e6-406e-96aa-a986d1140a7d")
 		)
 		(pad "8" thru_hole oval
@@ -2593,6 +2472,10 @@
 			(net 24 "/COL_6")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f33e5dae-7b9d-46f9-91cd-fc05cbd2139a")
 		)
 		(pad "9" thru_hole oval
@@ -2604,6 +2487,10 @@
 			(net 41 "/ROW_4_JUMP0")
 			(pinfunction "Pin_9")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "bd51d5b2-cfc3-433b-a0b2-030b924f702e")
 		)
 		(pad "10" thru_hole oval
@@ -2615,6 +2502,10 @@
 			(net 42 "/ROW_EQL")
 			(pinfunction "Pin_10")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e844aa1c-cd15-4620-a331-e4fcbd2b9031")
 		)
 		(pad "11" thru_hole oval
@@ -2626,6 +2517,10 @@
 			(net 43 "/ROW_1")
 			(pinfunction "Pin_11")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "86d2e0f0-ced1-4ba7-9253-a1f3c813980d")
 		)
 		(pad "12" thru_hole oval
@@ -2637,6 +2532,10 @@
 			(net 31 "/ROW_2")
 			(pinfunction "Pin_12")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d0649843-46fb-473c-921e-ab40d15779a1")
 		)
 		(pad "13" thru_hole oval
@@ -2648,6 +2547,10 @@
 			(net 33 "/ROW_3")
 			(pinfunction "Pin_13")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "af8bde1b-cc94-48fb-80b1-9bdf6b8cc1ae")
 		)
 		(pad "14" thru_hole oval
@@ -2659,6 +2562,10 @@
 			(net 44 "/LED_CAPS_LOCK")
 			(pinfunction "Pin_14")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0dad3593-78b0-425d-8518-8c5f0e25d471")
 		)
 		(pad "15" thru_hole oval
@@ -2670,6 +2577,10 @@
 			(net 45 "+3V3")
 			(pinfunction "Pin_15")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0742816d-b9c6-4655-ba33-c48d51a990e8")
 		)
 		(pad "16" thru_hole oval
@@ -2681,6 +2592,10 @@
 			(net 46 "/LED_KEYPAD")
 			(pinfunction "Pin_16")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9baec9da-d144-462d-af16-c9417abf4c06")
 		)
 		(pad "17" thru_hole oval
@@ -2692,6 +2607,10 @@
 			(net 47 "/LED_SCROLL_LOCK")
 			(pinfunction "Pin_17")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "b26dadb7-0522-4dd1-8e70-90a696b13bd8")
 		)
 		(pad "18" thru_hole oval
@@ -2703,6 +2622,10 @@
 			(net 48 "/LED_NUM_LOCK")
 			(pinfunction "Pin_18")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "45dc17e9-5af8-4640-8dfa-c200602aa33e")
 		)
 		(pad "19" thru_hole oval
@@ -2714,6 +2637,10 @@
 			(net 49 "/ROW_4_JUMP1")
 			(pinfunction "Pin_19")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d7bb80a2-f616-44f9-9a93-7f380be3ced0")
 		)
 		(pad "20" thru_hole oval
@@ -2725,6 +2652,10 @@
 			(net 76 "Net-(J8-Pin_20)")
 			(pinfunction "Pin_20")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "070ef405-13bd-4c58-944b-24fc7ad2779a")
 		)
 		(pad "21" thru_hole oval
@@ -2736,6 +2667,10 @@
 			(net 58 "Net-(J8-Pin_21)")
 			(pinfunction "Pin_21")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "7dee54c1-6abe-4ed6-90a4-3757c4fd08f3")
 		)
 		(pad "22" thru_hole oval
@@ -2747,6 +2682,10 @@
 			(net 59 "Net-(J8-Pin_22)")
 			(pinfunction "Pin_22")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "2421ab67-9b81-4c7c-adbb-10f9e6e5084b")
 		)
 		(pad "23" thru_hole oval
@@ -2758,6 +2697,10 @@
 			(net 60 "Net-(J8-Pin_23)")
 			(pinfunction "Pin_23")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ced0499d-a9bf-412b-a1ac-1f69cfc55d53")
 		)
 		(pad "24" thru_hole oval
@@ -2769,6 +2712,10 @@
 			(net 61 "Net-(J8-Pin_24)")
 			(pinfunction "Pin_24")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "68628794-50be-4b13-a3e4-1f187d5efa19")
 		)
 		(embedded_fonts no)
@@ -2841,6 +2788,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/59c9c858-b604-459b-b853-d1d3311cec2f")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -2881,6 +2829,10 @@
 			(net 76 "Net-(J8-Pin_20)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "8bffa048-1ef1-40a5-886b-9d6c3ea67d03")
 		)
 		(embedded_fonts no)
@@ -2943,6 +2895,7 @@
 		(path "/e9887cc6-ddd6-4e21-b014-bfefc5943455")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.227064 -0.735)
 			(end 0.227064 -0.735)
@@ -3061,6 +3014,10 @@
 			(roundrect_rratio 0.208333)
 			(net 79 "Net-(Q1-G)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "be17642d-ec48-4924-bf54-b4be7008f582")
 		)
 		(pad "2" smd roundrect
@@ -3070,6 +3027,10 @@
 			(roundrect_rratio 0.208333)
 			(net 81 "Net-(R12-Pad2)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9c27862a-99c7-4a07-a73f-cbca50e26552")
 		)
 		(embedded_fonts no)
@@ -3143,6 +3104,7 @@
 		(path "/55c54b5b-c14c-49be-8aac-603a2441530c")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.33 -1.33)
 			(end 0 -1.33)
@@ -3313,6 +3275,10 @@
 			(net 77 "+5V")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "23b8afc4-5cb7-42b8-a25f-80f63a8f4bbc")
 		)
 		(pad "2" thru_hole oval
@@ -3324,6 +3290,10 @@
 			(net 1 "GNDA")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3e423bf2-d10a-46ec-b9cb-1beb2f4ae4e4")
 		)
 		(pad "3" thru_hole oval
@@ -3335,6 +3305,10 @@
 			(net 62 "unconnected-(J7-Pin_3-Pad3)")
 			(pinfunction "Pin_3")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "6568c939-5584-4471-a821-599f718f05b8")
 		)
 		(pad "4" thru_hole oval
@@ -3346,6 +3320,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e0fab348-4d1b-4680-afc3-989d8e183399")
 		)
 		(pad "5" thru_hole oval
@@ -3357,6 +3335,10 @@
 			(net 7 "/COL_4")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "59b9ab41-7ff9-492f-8958-6d56e70e6405")
 		)
 		(pad "6" thru_hole oval
@@ -3368,6 +3350,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f12eaa78-3109-4ca8-84d6-adaa57276772")
 		)
 		(pad "7" thru_hole oval
@@ -3379,6 +3365,10 @@
 			(net 8 "/COL_3")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d09a76d5-a5d2-41d8-9017-122a56d8b744")
 		)
 		(pad "8" thru_hole oval
@@ -3390,6 +3380,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "15c22e9c-dc55-4976-be74-03c57e8472b9")
 		)
 		(pad "9" thru_hole oval
@@ -3401,6 +3395,10 @@
 			(net 19 "/COL_0")
 			(pinfunction "Pin_9")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "31625307-e837-4590-9e2a-7ce512b70011")
 		)
 		(pad "10" thru_hole oval
@@ -3412,6 +3410,10 @@
 			(net 9 "/ROW_ESC")
 			(pinfunction "Pin_10")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "8f5be527-3dfc-432b-b2c8-eabc2b92cd55")
 		)
 		(pad "11" thru_hole oval
@@ -3423,6 +3425,10 @@
 			(net 54 "/ROW_5_JUMP0")
 			(pinfunction "Pin_11")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "a19a56fb-b08b-4908-9028-d57b6cd6e940")
 		)
 		(pad "12" thru_hole oval
@@ -3434,6 +3440,10 @@
 			(net 55 "/COL_2_JUMP0")
 			(pinfunction "Pin_12")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d543fb7c-4740-4d50-a5ef-612b47b39ac5")
 		)
 		(pad "13" thru_hole oval
@@ -3445,6 +3455,10 @@
 			(net 18 "/COL_1")
 			(pinfunction "Pin_13")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3852430f-b4fc-41b3-969d-5e3670e749f4")
 		)
 		(pad "14" thru_hole oval
@@ -3456,6 +3470,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_14")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "75d4033f-fff8-4059-b2f4-76af2373e1b7")
 		)
 		(pad "15" thru_hole oval
@@ -3467,6 +3485,10 @@
 			(net 73 "Net-(J7-Pin_15)")
 			(pinfunction "Pin_15")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "aaeff1eb-aa8f-4020-9f92-81c8eb4759bf")
 		)
 		(pad "16" thru_hole oval
@@ -3478,6 +3500,10 @@
 			(net 72 "Net-(J7-Pin_16)")
 			(pinfunction "Pin_16")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0f15b841-43b8-425f-8d1c-c8daf46ca732")
 		)
 		(pad "17" thru_hole oval
@@ -3489,6 +3515,10 @@
 			(net 71 "Net-(J7-Pin_17)")
 			(pinfunction "Pin_17")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3d592494-6ae3-4663-baaf-6d48671708e0")
 		)
 		(pad "18" thru_hole oval
@@ -3500,6 +3530,10 @@
 			(net 70 "Net-(J7-Pin_18)")
 			(pinfunction "Pin_18")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9230b5ec-b298-4539-a5b7-b83bd182d6ad")
 		)
 		(pad "19" thru_hole oval
@@ -3511,6 +3545,10 @@
 			(net 56 "/ROW_5_JUMP1")
 			(pinfunction "Pin_19")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "bccc98dc-b499-4ddc-b12f-f69e4a6b13f3")
 		)
 		(pad "20" thru_hole oval
@@ -3522,6 +3560,10 @@
 			(net 57 "/COL_2_JUMP1")
 			(pinfunction "Pin_20")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "b1c2d74d-92da-486a-b40d-7639b4036511")
 		)
 		(pad "21" thru_hole oval
@@ -3533,6 +3575,10 @@
 			(net 50 "Net-(J7-Pin_21)")
 			(pinfunction "Pin_21")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "4049c5b4-8f05-46e8-ba3a-934fd40c9556")
 		)
 		(pad "22" thru_hole oval
@@ -3544,6 +3590,10 @@
 			(net 51 "Net-(J7-Pin_22)")
 			(pinfunction "Pin_22")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "31095f63-3260-44ab-b2c0-14038cc856b4")
 		)
 		(pad "23" thru_hole oval
@@ -3555,6 +3605,10 @@
 			(net 52 "Net-(J7-Pin_23)")
 			(pinfunction "Pin_23")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c65edb21-1962-44f3-a0d6-b88b18714df4")
 		)
 		(pad "24" thru_hole oval
@@ -3566,6 +3620,10 @@
 			(net 53 "Net-(J7-Pin_24)")
 			(pinfunction "Pin_24")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d857285e-6265-4e3c-ba53-afe737ed5cf9")
 		)
 		(embedded_fonts no)
@@ -3674,6 +3732,7 @@
 		(path "/b2a7ddff-c157-41ef-bb4a-fdd7fc046d85")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.220001 2.850164)
 			(end 0.633001 2.850164)
@@ -3863,6 +3922,10 @@
 			(net 29 "unconnected-(J3-Pin_1-Pad1)")
 			(pinfunction "Pin_1")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f6d2830b-56c8-4ff3-8d83-fdbe6a76a7f1")
 		)
 		(pad "2" thru_hole circle
@@ -3874,6 +3937,10 @@
 			(net 25 "unconnected-(J3-Pin_2-Pad2)")
 			(pinfunction "Pin_2")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "85929261-a46f-4083-ad96-895fff4cc826")
 		)
 		(pad "3" thru_hole circle
@@ -3885,6 +3952,10 @@
 			(net 11 "/ROW_6")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "4e4897b9-9221-40ad-87fb-d7d3a71a3142")
 		)
 		(pad "4" thru_hole circle
@@ -3896,6 +3967,10 @@
 			(net 13 "/ROW_7")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d7f9a8f2-1cc2-41a3-a4c4-3c2e8de5c335")
 		)
 		(pad "5" thru_hole circle
@@ -3907,6 +3982,10 @@
 			(net 12 "/ROW_8")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "2a9fb892-2a7b-4611-a655-a9662c69c74d")
 		)
 		(pad "6" thru_hole circle
@@ -3918,6 +3997,10 @@
 			(net 20 "/ROW_9")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "6fd89794-8941-4487-8f4c-2dc5e22f0804")
 		)
 		(pad "7" thru_hole circle
@@ -3929,6 +4012,10 @@
 			(net 24 "/COL_6")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "a8e305a6-7e41-4a5d-8526-68b4f8ff3b0e")
 		)
 		(pad "8" thru_hole circle
@@ -3940,6 +4027,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "91dac520-cf66-4396-bb1d-c9ad132327a6")
 		)
 		(pad "9" thru_hole circle
@@ -3951,6 +4042,10 @@
 			(net 26 "unconnected-(J3-Pin_9-Pad9)")
 			(pinfunction "Pin_9")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "bbdd2a95-02f5-4f15-ab72-2534c11a8697")
 		)
 		(pad "10" thru_hole circle
@@ -3962,6 +4057,10 @@
 			(net 22 "unconnected-(J3-Pin_10-Pad10)")
 			(pinfunction "Pin_10")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "54206657-14d2-4580-b1d3-6013d65586e0")
 		)
 		(pad "11" thru_hole circle
@@ -3973,6 +4072,10 @@
 			(net 27 "unconnected-(J3-Pin_11-Pad11)")
 			(pinfunction "Pin_11")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "db5e0c3a-9af0-4fe1-ac0c-7fef1291587d")
 		)
 		(pad "12" thru_hole circle
@@ -3984,6 +4087,10 @@
 			(net 28 "unconnected-(J3-Pin_12-Pad12)")
 			(pinfunction "Pin_12")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e17912d6-d3f3-41fe-aea9-fa659cde07a0")
 		)
 		(pad "13" thru_hole circle
@@ -3995,391 +4102,13 @@
 			(net 23 "unconnected-(J3-Pin_13-Pad13)")
 			(pinfunction "Pin_13")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "6e763154-170c-4e1b-b64e-7e646ec2c373")
 		)
 		(embedded_fonts no)
-	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
-		(layer "F.Cu")
-		(uuid "4f1f5d87-0694-4773-8131-f4035c205bd6")
-		(at 169.302944 115.809143)
-		(descr "Through hole straight pin header, 1x10, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x10 2.54mm single row")
-		(property "Reference" "J16"
-			(at 0 -2.33 0)
-			(layer "F.SilkS")
-			(uuid "7903bab9-50d8-4144-8d6e-a2e6b5b0fd83")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "REDUCER_THUMB_LEFT_10Pins"
-			(at 0 25.19 0)
-			(layer "F.Fab")
-			(uuid "c4246161-8752-464d-9823-d1102e34b0fe")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "60f776b8-56b0-49f2-a0e5-44fa5450618a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "392846ab-ea1d-42fb-931f-aea0666791d6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "digikeypn" "WM14526-ND"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9307e314-d554-4dc4-8281-40f865f4d278")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "39-53-2135"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4e585871-1102-47fa-a4b0-ac21a5caaa2a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "mouserpn" "538-39-53-2135"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ce363967-98f2-4e10-b587-365a28db604b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/ad0a0d7d-4e9d-413f-9ccc-4a220c580a6f/74263484-2def-442d-8efd-4aa16b3ba832")
-		(sheetname "pin_reducer_thumb_left")
-		(sheetfile "pin_reducer_thumb_left.kicad_sch")
-		(attr through_hole)
-		(fp_line
-			(start -1.33 -1.33)
-			(end 0 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8738c139-ccac-4aff-9b38-cb29f1a94ce9")
-		)
-		(fp_line
-			(start -1.33 0)
-			(end -1.33 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d8e2c687-e0f1-4a54-912f-cd7e7de5cdb8")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end -1.33 24.19)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "9ed7c418-96b7-41a4-a0b4-8cc29db986db")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end 1.33 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e6354507-a53d-4be4-9c57-f8edf14213a8")
-		)
-		(fp_line
-			(start -1.33 24.19)
-			(end 1.33 24.19)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "77c834e5-544c-4dcd-89c9-ecf5f590b465")
-		)
-		(fp_line
-			(start 1.33 1.27)
-			(end 1.33 24.19)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0ce0c65d-73b4-4c39-9b5e-7a99fb4a918b")
-		)
-		(fp_line
-			(start -1.8 -1.8)
-			(end -1.8 24.65)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "04964614-c190-4107-9668-35c3bd6ceb76")
-		)
-		(fp_line
-			(start -1.8 24.65)
-			(end 1.8 24.65)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "f54b3885-5740-4bee-9e48-79fd121d81e0")
-		)
-		(fp_line
-			(start 1.8 -1.8)
-			(end -1.8 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "22739597-b8b5-4c0e-9e50-dfed32fc4406")
-		)
-		(fp_line
-			(start 1.8 24.65)
-			(end 1.8 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "b2b48792-3da8-4689-87d6-932e5400a965")
-		)
-		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "23d96af0-8f9f-44f0-aba3-41bf3f694249")
-		)
-		(fp_line
-			(start -1.27 24.13)
-			(end -1.27 -0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "e3fcdca4-4d7f-439d-83d5-7170744b9440")
-		)
-		(fp_line
-			(start -0.635 -1.27)
-			(end 1.27 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "518f8e45-dec1-4f26-ba64-1c379e2079e8")
-		)
-		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 24.13)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7786cade-ed57-47aa-8ac2-685d255a2794")
-		)
-		(fp_line
-			(start 1.27 24.13)
-			(end -1.27 24.13)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "153573ee-4966-4617-b2ef-8232fe1a7c20")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 11.43 90)
-			(layer "F.Fab")
-			(uuid "0d9ee8db-bd61-4dc1-aa05-63c6b23f5628")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 94 "/pin_reducer_thumb_left/ROW_4")
-			(pinfunction "Pin_1")
-			(pintype "passive")
-			(uuid "e1e676d0-b407-4ce4-a80e-57af0127d839")
-		)
-		(pad "2" thru_hole oval
-			(at 0 2.54)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 92 "/pin_reducer_thumb_left/ROW_2")
-			(pinfunction "Pin_2")
-			(pintype "passive")
-			(uuid "48493575-256e-42c7-83b4-1c14c8ac2815")
-		)
-		(pad "3" thru_hole oval
-			(at 0 5.08)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 93 "/pin_reducer_thumb_left/ROW_5")
-			(pinfunction "Pin_3")
-			(pintype "passive")
-			(uuid "29e0d809-874f-4ff4-a1b1-f70a847efee2")
-		)
-		(pad "4" thru_hole oval
-			(at 0 7.62)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 95 "/pin_reducer_thumb_left/COL_6")
-			(pinfunction "Pin_4")
-			(pintype "passive")
-			(uuid "9c675de5-2b94-44a0-8ccb-0b854e4da512")
-		)
-		(pad "5" thru_hole oval
-			(at 0 10.16)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 96 "/pin_reducer_thumb_left/COL_5")
-			(pinfunction "Pin_5")
-			(pintype "passive")
-			(uuid "fa320493-0711-4d69-94b1-6dacd6cce42e")
-		)
-		(pad "6" thru_hole oval
-			(at 0 12.7)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 99 "unconnected-(J16-Pin_6-Pad6)")
-			(pinfunction "Pin_6")
-			(pintype "passive+no_connect")
-			(uuid "36de4e78-2866-4167-8cbf-9b09f9e0e84d")
-		)
-		(pad "7" thru_hole oval
-			(at 0 15.24)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 98 "unconnected-(J16-Pin_7-Pad7)")
-			(pinfunction "Pin_7")
-			(pintype "passive+no_connect")
-			(uuid "12311963-2b78-4b25-8bca-5ead79561acb")
-		)
-		(pad "8" thru_hole oval
-			(at 0 17.78)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 97 "/pin_reducer_thumb_left/ROW_3")
-			(pinfunction "Pin_8")
-			(pintype "passive")
-			(uuid "70341673-251a-4f72-8a7b-1098b83d9c0e")
-		)
-		(pad "9" thru_hole oval
-			(at 0 20.32)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 100 "unconnected-(J16-Pin_9-Pad9)")
-			(pinfunction "Pin_9")
-			(pintype "passive+no_connect")
-			(uuid "c2cbbef5-02f2-4547-b1a3-d5c090bf9664")
-		)
-		(pad "10" thru_hole oval
-			(at 0 22.86)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 101 "unconnected-(J16-Pin_10-Pad10)")
-			(pinfunction "Pin_10")
-			(pintype "passive+no_connect")
-			(uuid "c9167e13-c985-45da-894f-9be257ad7399")
-		)
-		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x10_P2.54mm_Vertical.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
@@ -4439,6 +4168,7 @@
 		(path "/169818bc-836f-4a30-8040-3c4496879df6")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -4479,6 +4209,10 @@
 			(net 81 "Net-(R12-Pad2)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "aba3773c-5ce9-4a46-8e3b-142ffb507a7b")
 		)
 		(embedded_fonts no)
@@ -4540,6 +4274,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/a5c79251-2020-47fd-9af8-8b69887db144")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -4580,6 +4315,10 @@
 			(net 71 "Net-(J7-Pin_17)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "85d84216-24c7-4be5-8491-8a2f7c69fdf4")
 		)
 		(embedded_fonts no)
@@ -4641,6 +4380,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/2eb841c9-b4cb-45c8-a00d-6b7183a75897")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -4681,6 +4421,10 @@
 			(net 70 "Net-(J7-Pin_18)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "68f54ba2-4316-47ad-92ce-ea7216bb7ff5")
 		)
 		(embedded_fonts no)
@@ -4743,6 +4487,7 @@
 		(path "/6c6d6ba1-ed63-4aa8-89f4-9e7ec3dc1290")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.410242 -0.56)
 			(end 0.410242 -0.56)
@@ -4861,6 +4606,10 @@
 			(roundrect_rratio 0.2380952381)
 			(net 3 "GND")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "341574bb-c134-4057-a29f-3b2a2b3a8736")
 		)
 		(pad "2" smd roundrect
@@ -4870,6 +4619,10 @@
 			(roundrect_rratio 0.2380952381)
 			(net 1 "GNDA")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dfe2987b-9632-46e4-bc91-5a7488b2cacf")
 		)
 		(embedded_fonts no)
@@ -4945,6 +4698,7 @@
 		(path "/8ef135e0-d5db-45d6-b1ca-a50142d74877")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.4 -3.8)
 			(end -2.4 -3.8)
@@ -5115,6 +4869,10 @@
 			(net 30 "/ROW_4")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "20d5ff3d-fc38-43a5-8e7f-d93a4ee3f037")
 		)
 		(pad "2" smd rect
@@ -5124,6 +4882,10 @@
 			(net 31 "/ROW_2")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d2d87cad-9651-4ff0-ab56-d5bc44186756")
 		)
 		(pad "3" smd rect
@@ -5133,6 +4895,10 @@
 			(net 32 "/ROW_5")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "44109d3c-40ad-4030-aca0-129ca093a824")
 		)
 		(pad "4" smd rect
@@ -5142,6 +4908,10 @@
 			(net 24 "/COL_6")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0544c688-feb4-4834-9f35-04049ae3cbb4")
 		)
 		(pad "5" smd rect
@@ -5151,6 +4921,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "5063eb44-4085-48ce-8a3f-503c2b9501f4")
 		)
 		(pad "6" smd rect
@@ -5160,6 +4934,10 @@
 			(net 33 "/ROW_3")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d243dd80-4117-49b1-8aab-2f135a7bbd0d")
 		)
 		(pad "7" smd rect
@@ -5169,6 +4947,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3afa7675-033e-40d0-9d0e-7c139a6fb84c")
 		)
 		(pad "8" smd rect
@@ -5178,6 +4960,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "15a2e0c5-f840-4a01-b8eb-6c1fb24758e0")
 		)
 		(embedded_fonts no)
@@ -5251,6 +5037,7 @@
 		(path "/b160d97a-5c15-43be-ba50-bc0e860a3765")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0 1.56)
 			(end -0.65 1.56)
@@ -5400,6 +5187,10 @@
 			(net 79 "Net-(Q1-G)")
 			(pinfunction "G")
 			(pintype "input")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "41f5d1cc-598b-4037-8e1d-2166b1a165ab")
 		)
 		(pad "2" smd roundrect
@@ -5410,6 +5201,10 @@
 			(net 80 "Net-(Q1-S)")
 			(pinfunction "S")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "af79da43-ca39-4466-aafc-04a9e8d5a35a")
 		)
 		(pad "3" smd roundrect
@@ -5420,6 +5215,10 @@
 			(net 78 "Net-(BZ1-+)")
 			(pinfunction "D")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "60014d82-edec-464c-bd37-03f19e048772")
 		)
 		(embedded_fonts no)
@@ -5493,6 +5292,7 @@
 		(path "/907e8339-0aa9-4d9a-b7d2-bf6b94f24a32")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 3.8 0)
 			(end 9.9 0)
@@ -5579,6 +5379,10 @@
 			(net 77 "+5V")
 			(pinfunction "-")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "929369b1-2613-4b15-9480-048d29794a38")
 		)
 		(pad "2" thru_hole circle
@@ -5590,6 +5394,10 @@
 			(net 78 "Net-(BZ1-+)")
 			(pinfunction "+")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "45828a2f-472b-4466-87e7-25f7d416c268")
 		)
 		(embedded_fonts no)
@@ -5662,6 +5470,7 @@
 		(property ki_fp_filters "MountingHole*Pad*")
 		(path "/f30184aa-9928-45c9-9aac-bd5e2bd36ad0")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 4.3 0)
@@ -5704,6 +5513,10 @@
 			(net 3 "GND")
 			(pinfunction "1")
 			(pintype "input")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e4932a09-b7d8-4c47-90b1-cd7cce19607a")
 		)
 		(embedded_fonts no)
@@ -5768,6 +5581,7 @@
 		(path "/a7dc4fca-75ff-49c8-9406-9a73aef26f18")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.4 -3.8)
 			(end -2.4 -3.8)
@@ -5938,6 +5752,10 @@
 			(net 11 "/ROW_6")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3491334b-d14b-4b0d-8347-f346e6e3f528")
 		)
 		(pad "2" smd rect
@@ -5947,6 +5765,10 @@
 			(net 13 "/ROW_7")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "8b548cb6-2e81-4497-ab13-b3e3d5653512")
 		)
 		(pad "3" smd rect
@@ -5956,6 +5778,10 @@
 			(net 12 "/ROW_8")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "42fe87d0-5382-415f-8d0f-617e52905ffc")
 		)
 		(pad "4" smd rect
@@ -5965,6 +5791,10 @@
 			(net 20 "/ROW_9")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "39226f03-7c7d-4f5d-addb-87d60f2287fc")
 		)
 		(pad "5" smd rect
@@ -5974,6 +5804,10 @@
 			(net 24 "/COL_6")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "05323804-fb6e-4626-8e69-327e3a49fdc0")
 		)
 		(pad "6" smd rect
@@ -5983,6 +5817,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f5172bb2-54c0-4882-acfc-a9986317d956")
 		)
 		(pad "7" smd rect
@@ -5992,6 +5830,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f88954cf-5782-4d53-a986-950df1d2ed91")
 		)
 		(pad "8" smd rect
@@ -6001,6 +5843,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "375ce1e9-ed0d-45b9-9e7d-be50042d891e")
 		)
 		(embedded_fonts no)
@@ -6073,6 +5919,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/57e96fce-b1cf-4756-bab5-d4d57a65840b")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -6113,6 +5960,10 @@
 			(net 51 "Net-(J7-Pin_22)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "1d9c510d-5fd4-4caf-988b-3dd35394b39c")
 		)
 		(embedded_fonts no)
@@ -6174,6 +6025,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/a560fa25-37d8-43a2-bdb9-0e7a27878618")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -6214,6 +6066,10 @@
 			(net 53 "Net-(J7-Pin_24)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "19082773-f679-4c29-a8c5-78fa4e580b75")
 		)
 		(embedded_fonts no)
@@ -6276,6 +6132,7 @@
 		(path "/0d56091f-dcc0-4462-bd16-8e1a76a7921e")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.227064 -0.735)
 			(end 0.227064 -0.735)
@@ -6394,6 +6251,10 @@
 			(roundrect_rratio 0.208333)
 			(net 3 "GND")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "089c5e19-7cd0-4bf1-9394-565029fa9d87")
 		)
 		(pad "2" smd roundrect
@@ -6403,6 +6264,10 @@
 			(roundrect_rratio 0.208333)
 			(net 79 "Net-(Q1-G)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "1c7a78a0-236f-4f22-8e59-2dad176b3773")
 		)
 		(embedded_fonts no)
@@ -6511,6 +6376,7 @@
 		(path "/5c67e2ce-6f78-4840-8861-e898f0890f43")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.220001 2.850164)
 			(end 0.633001 2.850164)
@@ -6700,6 +6566,10 @@
 			(net 37 "unconnected-(J6-Pin_1-Pad1)")
 			(pinfunction "Pin_1")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9a43bfb2-504d-4187-9d29-b87f3ce2516a")
 		)
 		(pad "2" thru_hole circle
@@ -6711,6 +6581,10 @@
 			(net 40 "unconnected-(J6-Pin_2-Pad2)")
 			(pinfunction "Pin_2")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dd598e4c-fd6e-45db-909a-ecebd48a697a")
 		)
 		(pad "3" thru_hole circle
@@ -6722,6 +6596,10 @@
 			(net 34 "unconnected-(J6-Pin_3-Pad3)")
 			(pinfunction "Pin_3")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0788ecc2-a8b4-454c-8e6d-4f04cefdf68c")
 		)
 		(pad "4" thru_hole circle
@@ -6733,6 +6611,10 @@
 			(net 35 "unconnected-(J6-Pin_4-Pad4)")
 			(pinfunction "Pin_4")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "31f7caf9-ca7e-4376-a343-ca1a3d1a53d3")
 		)
 		(pad "5" thru_hole circle
@@ -6744,6 +6626,10 @@
 			(net 36 "unconnected-(J6-Pin_5-Pad5)")
 			(pinfunction "Pin_5")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "47900cac-d477-416c-973e-50fe47e66672")
 		)
 		(pad "6" thru_hole circle
@@ -6755,6 +6641,10 @@
 			(net 33 "/ROW_3")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "6058c498-7d7a-4205-bf4f-3408f5f5d7cc")
 		)
 		(pad "7" thru_hole circle
@@ -6766,6 +6656,10 @@
 			(net 38 "unconnected-(J6-Pin_7-Pad7)")
 			(pinfunction "Pin_7")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9ea7eed5-5a22-4748-9e42-9b20b9157ea8")
 		)
 		(pad "8" thru_hole circle
@@ -6777,6 +6671,10 @@
 			(net 39 "unconnected-(J6-Pin_8-Pad8)")
 			(pinfunction "Pin_8")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dd010aeb-d64b-450e-8e83-1aa0e9b55282")
 		)
 		(pad "9" thru_hole circle
@@ -6788,6 +6686,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_9")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "52e2bde1-c47e-4992-a7ba-c1b7bd24324b")
 		)
 		(pad "10" thru_hole circle
@@ -6799,6 +6701,10 @@
 			(net 24 "/COL_6")
 			(pinfunction "Pin_10")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3de94a09-a080-4218-ac39-7656ca811910")
 		)
 		(pad "11" thru_hole circle
@@ -6810,6 +6716,10 @@
 			(net 32 "/ROW_5")
 			(pinfunction "Pin_11")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c8c5dec6-b3b2-4bc8-a12e-22540bd3b7c5")
 		)
 		(pad "12" thru_hole circle
@@ -6821,6 +6731,10 @@
 			(net 31 "/ROW_2")
 			(pinfunction "Pin_12")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0dffba0b-cda3-43a4-9eae-9c078b55f107")
 		)
 		(pad "13" thru_hole circle
@@ -6832,6 +6746,10 @@
 			(net 30 "/ROW_4")
 			(pinfunction "Pin_13")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "11d2595a-8c2d-4414-937e-b5b3dc932f95")
 		)
 		(embedded_fonts no)
@@ -6893,6 +6811,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/ba2ef077-82db-4d57-9d1d-f43c79b17763")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -6933,6 +6852,10 @@
 			(net 60 "Net-(J8-Pin_23)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dc51b527-428b-4879-b0d0-fb65fb8d4ef0")
 		)
 		(embedded_fonts no)
@@ -7030,6 +6953,7 @@
 		(path "/5a0b1c0d-dc96-41dd-94cb-38e56c14a01f")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 17.72 2.850164)
 			(end 17.72 -1.219728)
@@ -7219,6 +7143,10 @@
 			(net 11 "/ROW_6")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0a964ed9-ac1d-435f-ba05-12a424baa293")
 		)
 		(pad "2" thru_hole circle
@@ -7230,6 +7158,10 @@
 			(net 12 "/ROW_8")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e63b0e52-c46a-4c69-8831-4816117c221f")
 		)
 		(pad "3" thru_hole circle
@@ -7241,6 +7173,10 @@
 			(net 13 "/ROW_7")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "641d566a-4f1c-4d54-8cbe-c7c92985b0eb")
 		)
 		(pad "4" thru_hole circle
@@ -7252,6 +7188,10 @@
 			(net 7 "/COL_4")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "18700f5e-b0c7-498a-9bad-0e744f919693")
 		)
 		(pad "5" thru_hole circle
@@ -7263,6 +7203,10 @@
 			(net 14 "unconnected-(J2-Pin_5-Pad5)")
 			(pinfunction "Pin_5")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "b414137a-2127-40b7-8a48-d2a125219df5")
 		)
 		(pad "6" thru_hole circle
@@ -7274,6 +7218,10 @@
 			(net 15 "/ROW_MIN")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "1e2f8679-bd05-40d1-a9f9-bafae6905662")
 		)
 		(pad "7" thru_hole circle
@@ -7285,6 +7233,10 @@
 			(net 8 "/COL_3")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dea83b8e-ae72-456b-9d5d-bdfd801058b2")
 		)
 		(pad "8" thru_hole circle
@@ -7296,6 +7248,10 @@
 			(net 17 "/COL_2")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "af49fb90-740d-4256-861e-4b05d8b1761d")
 		)
 		(pad "9" thru_hole circle
@@ -7307,6 +7263,10 @@
 			(net 18 "/COL_1")
 			(pinfunction "Pin_9")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "075df113-e786-48f5-ba80-07fc7ee92524")
 		)
 		(pad "10" thru_hole circle
@@ -7318,6 +7278,10 @@
 			(net 19 "/COL_0")
 			(pinfunction "Pin_10")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9e0cdd95-f0b3-48b5-aa0a-4dbea0fc6d42")
 		)
 		(pad "11" thru_hole circle
@@ -7329,6 +7293,10 @@
 			(net 16 "unconnected-(J2-Pin_11-Pad11)")
 			(pinfunction "Pin_11")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ec7e2a4f-a456-4a17-ab43-ac5ea0261b68")
 		)
 		(pad "12" thru_hole circle
@@ -7340,6 +7308,10 @@
 			(net 20 "/ROW_9")
 			(pinfunction "Pin_12")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3cda8b7c-31e6-4137-b91c-ff042df4f2b9")
 		)
 		(pad "13" thru_hole circle
@@ -7351,6 +7323,10 @@
 			(net 21 "/ROW_0")
 			(pinfunction "Pin_13")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "a576d0cf-46dd-414a-96e2-2cb4e42548d3")
 		)
 		(embedded_fonts no)
@@ -7415,6 +7391,7 @@
 		(path "/9c7d4196-2a40-4f73-94a0-31167a49b33f")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.96 3.9)
 			(end 6.96 2.5)
@@ -7585,6 +7562,10 @@
 			(net 9 "/ROW_ESC")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "84806ebc-361b-42e5-9ea7-fb4b967e9c2a")
 		)
 		(pad "2" smd rect
@@ -7594,6 +7575,10 @@
 			(net 5 "/ROW_F1")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "5a30ad10-3bcb-4628-8448-989da17434aa")
 		)
 		(pad "3" smd rect
@@ -7603,6 +7588,10 @@
 			(net 6 "/ROW_F2")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "c0a82aab-538c-4d4b-976b-d4e765523597")
 		)
 		(pad "4" smd rect
@@ -7612,6 +7601,10 @@
 			(net 8 "/COL_3")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ccdca315-8c60-4206-a111-fb1196c9a981")
 		)
 		(pad "5" smd rect
@@ -7621,6 +7614,10 @@
 			(net 7 "/COL_4")
 			(pinfunction "Pin_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e066dbdd-598f-4d2a-9e5d-018095e99590")
 		)
 		(pad "6" smd rect
@@ -7630,6 +7627,10 @@
 			(net 10 "/COL_5")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "5d30c4b2-b6f3-4089-98ae-66b663a03d4b")
 		)
 		(pad "7" smd rect
@@ -7639,6 +7640,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "95326629-5c7f-4ea7-a484-3667bd0d72fd")
 		)
 		(pad "8" smd rect
@@ -7648,6 +7653,10 @@
 			(net 3 "GND")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9086d9bc-cb0b-485f-ac9c-889f36061770")
 		)
 		(embedded_fonts no)
@@ -7720,6 +7729,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/45f565df-ebb1-4923-b6a8-8ab268ba2a73")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 6 0)
@@ -7758,318 +7768,13 @@
 			(size 6 6)
 			(drill 6)
 			(layers "*.Cu" "*.Mask")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "4f8f38bf-2672-47ef-a5b5-8e6ab134d2b5")
 		)
 		(embedded_fonts no)
-	)
-	(footprint "dodo_conn:84953-6"
-		(layer "F.Cu")
-		(uuid "e8e4c3c4-f1c1-4ea6-a4d8-ea3cde4a5516")
-		(at 177.002944 126.509143 -90)
-		(property "Reference" "J15"
-			(at 0.34 -1.77 270)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "00cf2918-83f5-4c07-8c18-7f687497993b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.1)
-				)
-			)
-		)
-		(property "Value" "REDUCER_THUMB_LEFT_6Pins"
-			(at 0.34 -0.27 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "373ad01c-f011-4a61-89aa-878ded0d0117")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0e289877-7ea9-4f34-9b35-20f036fbd981")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 0.34 -1.27 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fdcc1bc4-e737-4daa-9d07-ba2e866be296")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/ad0a0d7d-4e9d-413f-9ccc-4a220c580a6f/2f60e360-a286-4742-bc20-78cca02f24a2")
-		(sheetname "pin_reducer_thumb_left")
-		(sheetfile "pin_reducer_thumb_left.kicad_sch")
-		(attr smd)
-		(fp_line
-			(start -6.96 3.9)
-			(end 6.96 3.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "763c6d38-8081-46b9-862d-944db1a17ec0")
-		)
-		(fp_line
-			(start 6.96 3.9)
-			(end 6.96 2.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "eae3e598-c0bb-4e2a-a97e-16b53719aa9c")
-		)
-		(fp_line
-			(start -6.96 2.5)
-			(end -6.96 3.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "349e26a4-733e-4e34-90ac-26d7892699b3")
-		)
-		(fp_line
-			(start -2.6 -3.8)
-			(end -2.6 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b5746fad-cbc7-4e6b-bb81-f23f534d9bfa")
-		)
-		(fp_line
-			(start -2.4 -3.8)
-			(end -2.4 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a0efc8d0-c34e-432d-b4cc-60903e566c22")
-		)
-		(fp_arc
-			(start -2.6 -3.8)
-			(mid -2.5 -3.9)
-			(end -2.4 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d15cb491-b376-4aa2-9233-27684c047ada")
-		)
-		(fp_arc
-			(start -2.4 -3.8)
-			(mid -2.5 -3.7)
-			(end -2.6 -3.8)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3649f8ec-c295-4eb3-8df4-cd7da966a38e")
-		)
-		(fp_line
-			(start -7.96 4.9)
-			(end -7.96 -4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "1b6a6889-671b-4f7d-aba7-d0bd7f616b21")
-		)
-		(fp_line
-			(start 7.96 4.9)
-			(end -7.96 4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "4dbb23e3-c2ec-47cb-bb51-6d6afc746c7d")
-		)
-		(fp_line
-			(start -7.96 -4.9)
-			(end 7.96 -4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "b81131f1-aee2-433d-a6af-0e31ee8f891f")
-		)
-		(fp_line
-			(start 7.96 -4.9)
-			(end 7.96 4.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "95989ae3-faae-492c-ac10-be68bb3d621e")
-		)
-		(fp_line
-			(start -6.96 3.9)
-			(end -6.96 -1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "92f5ec76-8cab-4dce-8b7e-af2190675760")
-		)
-		(fp_line
-			(start 6.96 3.9)
-			(end -6.96 3.9)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "e834d89a-9a6d-477b-acdc-13c8e4c1f962")
-		)
-		(fp_line
-			(start -6.96 -1.5)
-			(end 6.96 -1.5)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "bc7a58fa-c686-4ddb-8a9b-9dc6dc7d9e3d")
-		)
-		(fp_line
-			(start 6.96 -1.5)
-			(end 6.96 3.9)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7e47268d-364e-4e36-979f-4dd376f03c5c")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(uuid "55ad4419-aa52-4598-a8fa-fa43cbb8ca43")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
-				)
-			)
-		)
-		(pad "1" smd rect
-			(at -2.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 94 "/pin_reducer_thumb_left/ROW_4")
-			(pinfunction "Pin_1")
-			(pintype "passive")
-			(uuid "4c6f0ce8-2330-466a-9fda-40367c860406")
-		)
-		(pad "2" smd rect
-			(at -1.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 92 "/pin_reducer_thumb_left/ROW_2")
-			(pinfunction "Pin_2")
-			(pintype "passive")
-			(uuid "12c73915-c404-4de9-a108-0231aee286f4")
-		)
-		(pad "3" smd rect
-			(at -0.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 93 "/pin_reducer_thumb_left/ROW_5")
-			(pinfunction "Pin_3")
-			(pintype "passive")
-			(uuid "43c52c6d-433c-413d-822a-0d99706611f7")
-		)
-		(pad "4" smd rect
-			(at 0.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 95 "/pin_reducer_thumb_left/COL_6")
-			(pinfunction "Pin_4")
-			(pintype "passive")
-			(uuid "9dd0e088-d52a-442b-b29c-63e1ad989852")
-		)
-		(pad "5" smd rect
-			(at 1.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 96 "/pin_reducer_thumb_left/COL_5")
-			(pinfunction "Pin_5")
-			(pintype "passive")
-			(uuid "9ee8365c-13a4-4ccc-90c5-83abb1423921")
-		)
-		(pad "6" smd rect
-			(at 2.5 -2.5 270)
-			(size 0.61 2)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 97 "/pin_reducer_thumb_left/ROW_3")
-			(pinfunction "Pin_6")
-			(pintype "passive")
-			(uuid "f7c1500a-0fde-4308-9ac0-1acfc27cc615")
-		)
-		(pad "7" smd rect
-			(at -5.49 0.3 270)
-			(size 2.68 3.6)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 3 "GND")
-			(pinfunction "Pin_7")
-			(pintype "passive")
-			(uuid "318cc5fc-550b-48ef-a1ff-ef3b55406ffc")
-		)
-		(pad "8" smd rect
-			(at 5.49 0.3 270)
-			(size 2.68 3.6)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 3 "GND")
-			(pinfunction "Pin_8")
-			(pintype "passive")
-			(uuid "093da99f-e997-43c0-9f68-7760cdc76b08")
-		)
-		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/conn_mod/84953-6.stp"
-			(offset
-				(xyz 0 -2.5 1)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -90 0 0)
-			)
-		)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
@@ -8128,6 +7833,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/3c91bcb2-0731-4f7e-8326-9151efab84aa")
 		(sheetfile "kinesis_board.kicad_sch")
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
 			(end 0 1.2)
@@ -8168,6 +7874,10 @@
 			(net 73 "Net-(J7-Pin_15)")
 			(pinfunction "1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "304859a1-d382-44ce-918f-5ca3225a2dc9")
 		)
 		(embedded_fonts no)
@@ -8265,6 +7975,7 @@
 		(path "/691c4fd4-201a-43e3-b303-451c26e6e5b1")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.220001 -1.22)
 			(end 17.72 -1.219728)
@@ -8454,6 +8165,10 @@
 			(net 19 "/COL_0")
 			(pinfunction "Pin_1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "2a3fc8a1-1c5c-4ead-ba36-2c63eb79e736")
 		)
 		(pad "2" thru_hole circle
@@ -8465,6 +8180,10 @@
 			(net 32 "/ROW_5")
 			(pinfunction "Pin_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "cadf5520-5d50-40d0-8c02-de07690f04cc")
 		)
 		(pad "3" thru_hole circle
@@ -8476,6 +8195,10 @@
 			(net 30 "/ROW_4")
 			(pinfunction "Pin_3")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "93c859ea-5daa-44a3-9533-079014cd8829")
 		)
 		(pad "4" thru_hole circle
@@ -8487,6 +8210,10 @@
 			(net 33 "/ROW_3")
 			(pinfunction "Pin_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "88b03faf-fa26-4c06-9a8b-afe2449e2d1b")
 		)
 		(pad "5" thru_hole circle
@@ -8498,6 +8225,10 @@
 			(net 75 "unconnected-(J10-Pin_5-Pad5)")
 			(pinfunction "Pin_5")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3e2ef666-b683-4160-9928-ba7d4ff4fb85")
 		)
 		(pad "6" thru_hole circle
@@ -8509,6 +8240,10 @@
 			(net 31 "/ROW_2")
 			(pinfunction "Pin_6")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "bffb79e3-3d98-49c1-8746-79ad3ded0136")
 		)
 		(pad "7" thru_hole circle
@@ -8520,6 +8255,10 @@
 			(net 43 "/ROW_1")
 			(pinfunction "Pin_7")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3b12c660-e921-41b4-82ed-e4c26a387290")
 		)
 		(pad "8" thru_hole circle
@@ -8531,6 +8270,10 @@
 			(net 42 "/ROW_EQL")
 			(pinfunction "Pin_8")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9a845f2e-887f-4e19-8959-d46cafd9b939")
 		)
 		(pad "9" thru_hole circle
@@ -8542,6 +8285,10 @@
 			(net 18 "/COL_1")
 			(pinfunction "Pin_9")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "6787a97d-ccf6-4fb1-a82e-4cfb75bd9b52")
 		)
 		(pad "10" thru_hole circle
@@ -8553,6 +8300,10 @@
 			(net 74 "unconnected-(J10-Pin_10-Pad10)")
 			(pinfunction "Pin_10")
 			(pintype "passive+no_connect")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "02cf2f11-715b-4120-af6b-8adadef513c4")
 		)
 		(pad "11" thru_hole circle
@@ -8564,6 +8315,10 @@
 			(net 17 "/COL_2")
 			(pinfunction "Pin_11")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "af8a84c7-da3e-495f-94fc-7907508c0869")
 		)
 		(pad "12" thru_hole circle
@@ -8575,6 +8330,10 @@
 			(net 8 "/COL_3")
 			(pinfunction "Pin_12")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "7471d83e-5d4b-4bf1-96bd-4b1fa369ec8a")
 		)
 		(pad "13" thru_hole circle
@@ -8586,6 +8345,10 @@
 			(net 7 "/COL_4")
 			(pinfunction "Pin_13")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "49b784f9-7a51-4adb-bb17-7a49c78316cd")
 		)
 		(embedded_fonts no)
@@ -8648,6 +8411,7 @@
 		(path "/d87a26b5-4573-4b5b-b412-845f166c2fc6")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.227064 0.735)
 			(end 0.227064 0.735)
@@ -8766,6 +8530,10 @@
 			(roundrect_rratio 0.208333)
 			(net 3 "GND")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "e989a6cd-ba19-4c0a-bf37-d040eab9bf22")
 		)
 		(pad "2" smd roundrect
@@ -8775,392 +8543,14 @@
 			(roundrect_rratio 0.208333)
 			(net 80 "Net-(Q1-S)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "46b2be37-89d4-48a5-8614-1c3f7300d5a0")
 		)
 		(embedded_fonts no)
 		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
-		(layer "F.Cu")
-		(uuid "fcb32402-7631-4aa9-bf5e-26b157d812e3")
-		(at 178.802944 43.084143)
-		(descr "Through hole straight pin header, 1x10, 2.54mm pitch, single row")
-		(tags "Through hole pin header THT 1x10 2.54mm single row")
-		(property "Reference" "J14"
-			(at 0 -2.33 0)
-			(layer "F.SilkS")
-			(uuid "7aec8207-5dfa-4d82-9378-ecc1bf8ae879")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "REDUCER_THUMB_RIGHT_10Pins"
-			(at 0 25.19 0)
-			(layer "F.Fab")
-			(uuid "f520ab89-f5b8-4cc4-91f6-2d6b03e2f4bd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "62cf591a-0ff8-43db-a279-f5ab8b4134fe")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "42ce7af0-b075-4465-9b4a-d92af6e29e25")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "digikeypn" "WM14526-ND"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8485be3f-50e2-410f-8e82-e06cd6b86344")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "39-53-2135"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "42d339e4-7164-42ed-b775-6f2e9f86548b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "mouserpn" "538-39-53-2135"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fd97d658-863f-4503-86b4-70363b2605d3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/3fe04173-e054-430e-b078-6a720d492cdb/3fe1b4e1-0a03-4b54-82f9-ce2dac021637")
-		(sheetname "pin_reducer_thumb_right")
-		(sheetfile "pin_reducer_thumb_right.kicad_sch")
-		(attr through_hole)
-		(fp_line
-			(start -1.33 -1.33)
-			(end 0 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "99775a36-9261-4bd6-965c-b9652c36dea4")
-		)
-		(fp_line
-			(start -1.33 0)
-			(end -1.33 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0afac352-24b1-4a5d-ad0b-7121d57a43c6")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end -1.33 24.19)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "91144fd7-8401-4397-aac5-6fbe310ef301")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end 1.33 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f6910434-994f-4a81-9445-138f0ecb4b72")
-		)
-		(fp_line
-			(start -1.33 24.19)
-			(end 1.33 24.19)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b6cdbfb4-4a86-45a9-91fd-92bda0089cb7")
-		)
-		(fp_line
-			(start 1.33 1.27)
-			(end 1.33 24.19)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "17b76ab0-ff32-488c-b190-d77ed4ca0fa1")
-		)
-		(fp_line
-			(start -1.8 -1.8)
-			(end -1.8 24.65)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "151526ee-05f6-4862-a16a-1a64776e5a8f")
-		)
-		(fp_line
-			(start -1.8 24.65)
-			(end 1.8 24.65)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "408f1b60-ba74-4e1a-bad7-23fecbd19547")
-		)
-		(fp_line
-			(start 1.8 -1.8)
-			(end -1.8 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "a5c46874-5660-4955-ad20-f5d65ca10ca6")
-		)
-		(fp_line
-			(start 1.8 24.65)
-			(end 1.8 -1.8)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "bc1839dc-fe81-4e8a-9319-1a31a75b001f")
-		)
-		(fp_line
-			(start -1.27 -0.635)
-			(end -0.635 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "a82a1c0d-bd9d-4c8b-a99d-b69e49c047fc")
-		)
-		(fp_line
-			(start -1.27 24.13)
-			(end -1.27 -0.635)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6f531d23-954a-455d-9973-a62d9e2d4424")
-		)
-		(fp_line
-			(start -0.635 -1.27)
-			(end 1.27 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "5d9cf1dc-d338-4188-bc04-e500be8dad91")
-		)
-		(fp_line
-			(start 1.27 -1.27)
-			(end 1.27 24.13)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "d73e5029-897a-4ae6-8c5a-e04587ede277")
-		)
-		(fp_line
-			(start 1.27 24.13)
-			(end -1.27 24.13)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "ed9aa298-1b20-44fe-843d-1564d437c28d")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 11.43 90)
-			(layer "F.Fab")
-			(uuid "075b5b71-b639-4525-8521-d50c82a32708")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 91 "unconnected-(J14-Pin_1-Pad1)")
-			(pinfunction "Pin_1")
-			(pintype "passive+no_connect")
-			(uuid "d39ef05e-34cc-4d81-8210-14327d5e40a7")
-		)
-		(pad "2" thru_hole oval
-			(at 0 2.54)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 90 "unconnected-(J14-Pin_2-Pad2)")
-			(pinfunction "Pin_2")
-			(pintype "passive+no_connect")
-			(uuid "bc4491a2-e30d-4d21-afa6-1ca122be6174")
-		)
-		(pad "3" thru_hole oval
-			(at 0 5.08)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 86 "/pin_reducer_thumb_right/ROW_6")
-			(pinfunction "Pin_3")
-			(pintype "passive")
-			(uuid "5c5d685c-c8bb-47c9-80aa-c573bcc056f1")
-		)
-		(pad "4" thru_hole oval
-			(at 0 7.62)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 85 "/pin_reducer_thumb_right/ROW_7")
-			(pinfunction "Pin_4")
-			(pintype "passive")
-			(uuid "45acd710-15de-4263-9bf0-2fca16ef3936")
-		)
-		(pad "5" thru_hole oval
-			(at 0 10.16)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 84 "/pin_reducer_thumb_right/ROW_8")
-			(pinfunction "Pin_5")
-			(pintype "passive")
-			(uuid "097ed1e1-38b2-4603-9d05-57784af946a7")
-		)
-		(pad "6" thru_hole oval
-			(at 0 12.7)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 87 "/pin_reducer_thumb_right/ROW_9")
-			(pinfunction "Pin_6")
-			(pintype "passive")
-			(uuid "3c7da74f-08de-4bf9-8bb0-c5060a54650c")
-		)
-		(pad "7" thru_hole oval
-			(at 0 15.24)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 82 "/pin_reducer_thumb_right/COL_6")
-			(pinfunction "Pin_7")
-			(pintype "passive")
-			(uuid "ac4f0303-ec23-496b-ad8f-ad03f5a9782f")
-		)
-		(pad "8" thru_hole oval
-			(at 0 17.78)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 83 "/pin_reducer_thumb_right/COL_5")
-			(pinfunction "Pin_8")
-			(pintype "passive")
-			(uuid "b1595b13-4cf2-41b2-9299-691ab3cb2ae8")
-		)
-		(pad "9" thru_hole oval
-			(at 0 20.32)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 89 "unconnected-(J14-Pin_9-Pad9)")
-			(pinfunction "Pin_9")
-			(pintype "passive+no_connect")
-			(uuid "6da847e1-b700-4153-9426-58e83792f42d")
-		)
-		(pad "10" thru_hole oval
-			(at 0 22.86)
-			(size 1.7 1.7)
-			(drill 1)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net 88 "unconnected-(J14-Pin_10-Pad10)")
-			(pinfunction "Pin_10")
-			(pintype "passive+no_connect")
-			(uuid "0a9bcc25-8d98-47a4-9d05-4096f4a3f41c")
-		)
-		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x10_P2.54mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9271,6 +8661,7 @@
 		(path "/a8cd8041-e385-4887-841d-d3c83f6d45c5")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -9390,6 +8781,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 47 "/LED_SCROLL_LOCK")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "44bd753f-6db6-4c4b-b52f-2edef7ff48a0")
 		)
 		(pad "2" smd roundrect
@@ -9399,6 +8794,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 67 "Net-(LED2-K)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dd1f28dc-d1ed-4e73-a3d1-600dd46d64e9")
 		)
 		(embedded_fonts no)
@@ -9474,6 +8873,7 @@
 		(path "/44f4f5e1-765b-41b2-bd58-b5c907b33f47")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -9593,6 +8993,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 49 "/ROW_4_JUMP1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "325c2011-23db-4b98-bc19-19748cdf489a")
 		)
 		(pad "2" smd roundrect
@@ -9602,6 +9006,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 30 "/ROW_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "fd56d41f-27da-42df-bc20-46eacc03a2f2")
 		)
 		(embedded_fonts no)
@@ -9716,6 +9124,7 @@
 		(path "/f21c914c-615f-47cb-bf8e-08376fece77e")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -9835,6 +9244,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 48 "/LED_NUM_LOCK")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "8df95b75-c0b8-4664-85bd-46dcfb2304e8")
 		)
 		(pad "2" smd roundrect
@@ -9844,6 +9257,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 68 "Net-(LED3-K)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "0119d7f4-dbd9-4b61-a0a1-8614c5d8007b")
 		)
 		(embedded_fonts no)
@@ -9958,6 +9375,7 @@
 		(path "/4d981660-294e-4b90-b0eb-a4abd7a55f4c")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -10077,6 +9495,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 46 "/LED_KEYPAD")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "44971f31-ae71-49a8-97d7-fab9d36d0ac3")
 		)
 		(pad "2" smd roundrect
@@ -10086,6 +9508,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 66 "Net-(LED1-K)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "63082c97-b16c-4c36-88f0-0252c64bde06")
 		)
 		(embedded_fonts no)
@@ -10161,6 +9587,7 @@
 		(path "/79118a1a-8a8b-4ef5-81cd-0d5d9dccc1b3")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -10280,6 +9707,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 57 "/COL_2_JUMP1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "dffb8320-98a3-4f8c-8cfb-d7057ed5e444")
 		)
 		(pad "2" smd roundrect
@@ -10289,6 +9720,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 17 "/COL_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3bd5eb53-b78f-47cf-a1e9-88f6449026b8")
 		)
 		(embedded_fonts no)
@@ -10403,6 +9838,7 @@
 		(path "/bbc3db73-e163-425c-b875-125ced024793")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 1.135)
 			(end -2.46 1.135)
@@ -10543,6 +9979,10 @@
 			(net 69 "Net-(LED4-K)")
 			(pinfunction "K")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "9ae7b5c4-d117-4cf0-9a56-958ea1488c67")
 		)
 		(pad "2" smd roundrect
@@ -10553,6 +9993,10 @@
 			(net 45 "+3V3")
 			(pinfunction "A")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "550fd18c-c469-464e-b461-3a66218f1e76")
 		)
 		(embedded_fonts no)
@@ -10667,6 +10111,7 @@
 		(path "/bd6bb3df-bf9c-4b4e-925b-bc8499d4272c")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 1.135)
 			(end -2.46 1.135)
@@ -10807,6 +10252,10 @@
 			(net 68 "Net-(LED3-K)")
 			(pinfunction "K")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ea58f5ef-6cba-44a2-b7ea-c70efda3729d")
 		)
 		(pad "2" smd roundrect
@@ -10817,6 +10266,10 @@
 			(net 45 "+3V3")
 			(pinfunction "A")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "1631266b-cb5a-4d90-857b-012277444eec")
 		)
 		(embedded_fonts no)
@@ -10892,6 +10345,7 @@
 		(path "/ffa6b8e8-7b1d-41ff-8bbb-e5514f3e4fe3")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -11011,6 +10465,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 32 "/ROW_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f1ef5aea-9de1-4f33-a1b9-5383f775663b")
 		)
 		(pad "2" smd roundrect
@@ -11020,6 +10478,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 54 "/ROW_5_JUMP0")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "93215cf8-2d35-4ace-aaa6-32c14d653e1c")
 		)
 		(embedded_fonts no)
@@ -11095,6 +10557,7 @@
 		(path "/d05ee204-e810-42f4-acc9-899168a55124")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -11214,6 +10677,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 17 "/COL_2")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "f43e30f2-d4d5-41ff-ab63-0d7ca9e64e97")
 		)
 		(pad "2" smd roundrect
@@ -11223,6 +10690,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 55 "/COL_2_JUMP0")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "a9ae02f9-3b69-4eb0-b7b0-6ad6c204db82")
 		)
 		(embedded_fonts no)
@@ -11337,6 +10808,7 @@
 		(path "/c0654e60-29ff-4a90-bbc6-12f01e365c5f")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 1.135)
 			(end -2.46 1.135)
@@ -11477,6 +10949,10 @@
 			(net 66 "Net-(LED1-K)")
 			(pinfunction "K")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "fd1ee02b-4d77-4ed5-9ade-8e1d3249def5")
 		)
 		(pad "2" smd roundrect
@@ -11487,6 +10963,10 @@
 			(net 45 "+3V3")
 			(pinfunction "A")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d53aae4c-02cb-4fbf-a0fc-11802152528e")
 		)
 		(embedded_fonts no)
@@ -11601,6 +11081,7 @@
 		(path "/3efb52e9-9b54-487c-b6d5-9ce1012412b6")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -11720,6 +11201,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 44 "/LED_CAPS_LOCK")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d0d5de00-3997-4386-ba0a-b68e223fdbe5")
 		)
 		(pad "2" smd roundrect
@@ -11729,6 +11214,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 69 "Net-(LED4-K)")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "ee388bda-7dfb-4a45-a22f-c1b52c377773")
 		)
 		(embedded_fonts no)
@@ -11804,6 +11293,7 @@
 		(path "/999c1e54-4708-432f-81ec-7674d4a8b233")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -11923,6 +11413,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 56 "/ROW_5_JUMP1")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d2a85370-90f3-4192-b19e-ad7211a23dc0")
 		)
 		(pad "2" smd roundrect
@@ -11932,6 +11426,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 32 "/ROW_5")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "524a3821-28ea-448e-af88-7bcf1a627793")
 		)
 		(embedded_fonts no)
@@ -12007,6 +11505,7 @@
 		(path "/495c4133-a83e-4f1b-954e-fa8a9df0fe85")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.727064 0.91)
 			(end 0.727064 0.91)
@@ -12126,6 +11625,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 30 "/ROW_4")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "89204815-827c-44e2-b720-27cf95d43d6e")
 		)
 		(pad "2" smd roundrect
@@ -12135,6 +11638,10 @@
 			(roundrect_rratio 0.1923076923)
 			(net 41 "/ROW_4_JUMP0")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "3dcae5fc-0872-4a46-b34f-70b88fa55342")
 		)
 		(embedded_fonts no)
@@ -12249,6 +11756,7 @@
 		(path "/3749d49c-42b4-4329-9b1d-1629e713b032")
 		(sheetfile "kinesis_board.kicad_sch")
 		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 1.135)
 			(end -2.46 1.135)
@@ -12389,6 +11897,10 @@
 			(net 67 "Net-(LED2-K)")
 			(pinfunction "K")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "984a9b9f-0f86-4e00-b5f3-356f5c4d4232")
 		)
 		(pad "2" smd roundrect
@@ -12399,6 +11911,10 @@
 			(net 45 "+3V3")
 			(pinfunction "A")
 			(pintype "passive")
+			(tenting
+				(front none)
+				(back none)
+			)
 			(uuid "d3da5234-6f8e-4abe-876c-fb3f798ba23c")
 		)
 		(embedded_fonts no)
@@ -12497,16 +12013,6 @@
 		(uuid "0c3efded-aa88-453d-93f8-b2db6b2691f5")
 	)
 	(gr_line
-		(start 165.402944 140.809143)
-		(end 183.602944 140.809143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "0f9cf0dd-4909-4fcf-adfe-8492d08b6b10")
-	)
-	(gr_line
 		(start 163.602944 64.809143)
 		(end 163.602944 40.809143)
 		(stroke
@@ -12515,16 +12021,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "232168d4-26af-4f6e-9006-a8a4fdfbd194")
-	)
-	(gr_line
-		(start 183.602944 68.009143)
-		(end 183.602944 40.809143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "24d0bbbf-7f06-4a1a-b805-416d2160a3d5")
 	)
 	(gr_arc
 		(start 163.602944 116.809143)
@@ -12569,16 +12065,6 @@
 		(layer "Edge.Cuts")
 		(uuid "386bed23-28c3-47ed-ad7d-40bd28f3262f")
 	)
-	(gr_line
-		(start 168.602944 68.009143)
-		(end 183.602944 68.009143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "3db1fc1d-630c-4aea-9da7-feedf1bbe102")
-	)
 	(gr_arc
 		(start 126.852944 49.559143)
 		(mid 127.219061 48.67526)
@@ -12600,17 +12086,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "6c8477ed-6e41-4747-9f97-c758eca0f4d2")
-	)
-	(gr_arc
-		(start 165.402944 116.809143)
-		(mid 166.340205 114.546404)
-		(end 168.602944 113.609144)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "6ea742d1-9858-41ff-953b-7f9aa4cf2b68")
 	)
 	(gr_circle
 		(center 221.352944 90.809143)
@@ -12644,16 +12119,6 @@
 		(layer "Edge.Cuts")
 		(uuid "881c0def-6478-4f9e-b292-7b33b06a147a")
 	)
-	(gr_line
-		(start 165.402944 40.809143)
-		(end 183.602944 40.809143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "88d39813-0d87-4968-990c-123328935e63")
-	)
 	(gr_arc
 		(start 128.102944 52.809143)
 		(mid 127.219061 52.443026)
@@ -12685,16 +12150,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "92d4e5ae-2083-47c4-8cf2-53517bf1aa7c")
-	)
-	(gr_line
-		(start 168.602944 113.609143)
-		(end 183.602944 113.609143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "9efb138f-b88c-4819-ab99-6a9a38a81cfa")
 	)
 	(gr_line
 		(start 129.352944 130.059143)
@@ -12758,26 +12213,6 @@
 		(layer "Edge.Cuts")
 		(uuid "b957c48a-5782-4f11-ab84-b33749730b88")
 	)
-	(gr_line
-		(start 165.402944 64.809143)
-		(end 165.402944 40.809143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "bad738e4-8d48-4794-b041-bd77e72ed9ad")
-	)
-	(gr_line
-		(start 183.602944 140.809143)
-		(end 183.602944 113.609143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "bf66ddde-98bb-494a-8dc6-f5922e3dd8cf")
-	)
 	(gr_arc
 		(start 128.102944 133.309143)
 		(mid 127.219029 132.943058)
@@ -12820,27 +12255,6 @@
 		(layer "Edge.Cuts")
 		(uuid "f3126e3b-537b-4928-bf85-9bdeaf31446c")
 	)
-	(gr_line
-		(start 165.402944 116.809143)
-		(end 165.402944 140.809143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "f40077cb-395a-4af0-9c11-199643b3a486")
-	)
-	(gr_arc
-		(start 168.602944 68.009143)
-		(mid 166.340203 67.071885)
-		(end 165.402944 64.809143)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "fb2bb9b7-0c5c-489c-8855-ab45b917e8d5")
-	)
 	(segment
 		(start 153.762944 102.239143)
 		(end 156.422944 102.239143)
@@ -12854,6 +12268,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 1)
 		(uuid "afd44d0a-5e9f-4441-86e4-46514e617616")
 	)
@@ -12887,6 +12315,20 @@
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
 		(free yes)
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 3)
 		(uuid "31f01653-5bc2-4227-a63d-30a481b16532")
 	)
@@ -12895,6 +12337,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 3)
 		(uuid "715b8f8b-9769-413e-a11c-ab889a9a6b17")
 	)
@@ -12903,6 +12359,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 3)
 		(uuid "fb5d2b41-a420-4c61-9298-c100ed693d39")
 	)
@@ -12911,6 +12381,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 3)
 		(uuid "fc7bd449-7936-438e-bb66-e1dce3d800ba")
 	)
@@ -13079,6 +12563,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 5)
 		(uuid "3fcef656-0d1e-47cf-967d-a712ae2c40c9")
 	)
@@ -13087,6 +12585,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 5)
 		(uuid "4648d958-fc12-4ed5-bac2-b4829019454f")
 	)
@@ -13095,6 +12607,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 5)
 		(uuid "63f9d56d-7de1-43ce-ac73-a7e6f7b610d8")
 	)
@@ -13103,6 +12629,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 5)
 		(uuid "928f7d92-42f7-498f-bcbb-58d158341f73")
 	)
@@ -13535,6 +13075,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "00cf25af-10b6-45b6-88b0-f2e6a88fae6d")
 	)
@@ -13543,6 +13097,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "13979ced-4e69-4cc0-8597-19a36a4ae762")
 	)
@@ -13551,6 +13119,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "143807a6-e597-4c71-a831-386c533bf5d7")
 	)
@@ -13559,6 +13141,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "46fc28aa-68ba-4598-9749-e6b36772a6af")
 	)
@@ -13567,6 +13163,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "881021cb-7f46-405f-b732-d62cf6b8f0b3")
 	)
@@ -13575,6 +13185,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "b56781cf-eab1-4cf8-abbe-a040fca91f90")
 	)
@@ -13583,6 +13207,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 6)
 		(uuid "ce18c9eb-79eb-4c1b-80d3-e9b54e2b879d")
 	)
@@ -13919,6 +13557,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 7)
 		(uuid "37b08805-0a74-468e-a9e7-1b2a50172b7c")
 	)
@@ -13927,6 +13579,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 7)
 		(uuid "40ce3199-1f7b-47eb-ad11-e96ba447da58")
 	)
@@ -13935,6 +13601,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 7)
 		(uuid "5de5e4a3-2b8c-40cc-b1bf-6d1e803ce016")
 	)
@@ -13943,6 +13623,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 7)
 		(uuid "747fef8a-f9ba-403b-ba2b-43505669a7dc")
 	)
@@ -13951,6 +13645,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 7)
 		(uuid "a14c6e70-43bc-4007-a6f4-e1d1da647d5a")
 	)
@@ -14151,6 +13859,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 8)
 		(uuid "0bba0ad8-8528-4a1b-a250-ec1f87a3b971")
 	)
@@ -14159,6 +13881,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 8)
 		(uuid "4f093e74-a6ec-4c31-82a8-5a4f8939fd52")
 	)
@@ -14167,6 +13903,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 8)
 		(uuid "9bdde60f-8d77-4f60-a8fe-01a85833ed1f")
 	)
@@ -14175,6 +13925,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 8)
 		(uuid "a9558f61-d683-4f64-b660-9949c117c85d")
 	)
@@ -14503,6 +14267,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 9)
 		(uuid "ba797fb8-7af7-434b-99cf-2030cac181be")
 	)
@@ -14511,6 +14289,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 9)
 		(uuid "e0ac9169-a903-4581-ae5d-2182694f8cba")
 	)
@@ -14727,6 +14519,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 10)
 		(uuid "4e33aacb-864e-4985-8c0f-d8bfeb5791b1")
 	)
@@ -14735,6 +14541,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 10)
 		(uuid "53ad1984-f900-4731-9aaa-f8ff40873ce5")
 	)
@@ -14743,6 +14563,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 10)
 		(uuid "a5389823-1a8f-4338-b3e0-2d21c54a8609")
 	)
@@ -14751,6 +14585,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 10)
 		(uuid "de13315d-879b-4090-8459-eb92307163c3")
 	)
@@ -15215,6 +15063,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 11)
 		(uuid "03faa274-d97f-4964-8131-d6e72a1c2c42")
 	)
@@ -15223,6 +15085,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 11)
 		(uuid "ab47b1d8-285b-470e-9814-01c4a5e4a321")
 	)
@@ -15471,6 +15347,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 12)
 		(uuid "7f032269-32c9-472f-aa6e-d462f863be80")
 	)
@@ -15479,6 +15369,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 12)
 		(uuid "b38b3e81-65df-4c7b-968a-4fbd3e0956e8")
 	)
@@ -15487,6 +15391,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 12)
 		(uuid "f013d74a-4e4f-4e62-8d2c-7d6974e36b73")
 	)
@@ -15663,6 +15581,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 13)
 		(uuid "9138286c-2ee4-4f62-9b26-3b85a20ea317")
 	)
@@ -15671,6 +15603,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 13)
 		(uuid "9f3560c1-1098-4dab-b89e-b598d110141e")
 	)
@@ -15911,6 +15857,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 15)
 		(uuid "7f447222-86fa-4422-b78c-e0146437bb7f")
 	)
@@ -15919,6 +15879,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 15)
 		(uuid "f3ecc343-9105-48cc-bfdd-1f2db5cf8945")
 	)
@@ -16055,6 +16029,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 17)
 		(uuid "37f57f6f-65b3-49b0-ab11-e227a81e9d00")
 	)
@@ -16063,6 +16051,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 17)
 		(uuid "a3812ee6-5a93-442d-9443-fd07023b43b4")
 	)
@@ -16071,6 +16073,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 17)
 		(uuid "b2965a0f-8012-4cc4-8135-c0d3950e29a9")
 	)
@@ -16079,6 +16095,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 17)
 		(uuid "b9a10849-9b22-44ba-a140-cbb8e3ee93bb")
 	)
@@ -16087,6 +16117,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 17)
 		(uuid "fc44508d-ec99-40e5-bf41-f3041c45d7de")
 	)
@@ -16463,6 +16507,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 18)
 		(uuid "108c4f49-68c3-4599-815f-ceea65594ae9")
 	)
@@ -16471,6 +16529,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 18)
 		(uuid "38473557-f64d-4005-b6de-448073d8a50d")
 	)
@@ -16479,6 +16551,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 18)
 		(uuid "70411d32-6b3b-4530-8381-3ce0f7e30b1a")
 	)
@@ -16487,6 +16573,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 18)
 		(uuid "8b65d059-54ab-468e-aa35-5aff4b405ca1")
 	)
@@ -16495,6 +16595,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 18)
 		(uuid "d5b97568-66c7-4c7c-8028-091f125dc817")
 	)
@@ -16503,6 +16617,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 18)
 		(uuid "dd8a8a54-3db8-4881-8cd4-7e6f6b080be2")
 	)
@@ -16823,6 +16951,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 19)
 		(uuid "1c4239ae-b966-4026-bdb4-14bfbd4fa5b6")
 	)
@@ -16831,6 +16973,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 19)
 		(uuid "9908b32a-c23a-4add-b6c3-e72d3fcf9e7f")
 	)
@@ -16839,6 +16995,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 19)
 		(uuid "d8ab58f0-40ba-4fdb-9d8b-a8509b61d312")
 	)
@@ -16847,6 +17017,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 19)
 		(uuid "da003e68-7dea-437b-88f7-804a399cff72")
 	)
@@ -16855,6 +17039,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 19)
 		(uuid "dffd72bb-c0f7-4a4c-9dc2-e89733502b17")
 	)
@@ -17047,6 +17245,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 20)
 		(uuid "00edb0d7-5d2e-4176-95a2-418202b27107")
 	)
@@ -17055,6 +17267,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 20)
 		(uuid "2e59148a-398c-4670-828a-a062686e0496")
 	)
@@ -17063,6 +17289,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 20)
 		(uuid "adbf678e-5389-415f-93d7-784e0132f6d0")
 	)
@@ -17071,6 +17311,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 20)
 		(uuid "db5b761e-2373-44c8-a3de-cab3ad197249")
 	)
@@ -17271,6 +17525,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 21)
 		(uuid "3ae03a92-1cee-4d85-929e-26974fcb54dd")
 	)
@@ -17279,6 +17547,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 21)
 		(uuid "b9ceed6f-8ccc-413c-9727-39d09bf8d8e6")
 	)
@@ -17359,6 +17641,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 24)
 		(uuid "0afb74e1-47e0-4472-9993-c7756a5516bf")
 	)
@@ -17367,6 +17663,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 24)
 		(uuid "ecd96100-889f-4b59-8e3e-30510afcd73c")
 	)
@@ -17735,6 +18045,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 30)
 		(uuid "072004d0-f816-4d99-badd-0d92031d1019")
 	)
@@ -17743,6 +18067,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 30)
 		(uuid "23538d96-87a6-4058-a294-ac8bb9e640af")
 	)
@@ -17751,6 +18089,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 30)
 		(uuid "92aefca6-5627-4a3f-bae7-006756c850c3")
 	)
@@ -17759,6 +18111,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 30)
 		(uuid "e22906c3-fcdc-4312-9669-459f2b7d7ea8")
 	)
@@ -17935,6 +18301,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 31)
 		(uuid "51c91afa-f9f6-4081-aba5-1dd1ee8417b4")
 	)
@@ -17943,6 +18323,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 31)
 		(uuid "6069b3a9-2eac-4970-8a3f-86e2235f9f8f")
 	)
@@ -18151,6 +18545,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 32)
 		(uuid "19b1cab1-3a30-4492-a222-ce292f8705c6")
 	)
@@ -18159,6 +18567,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 32)
 		(uuid "43dccc9f-be76-4e93-8b37-951884df68c1")
 	)
@@ -18167,6 +18589,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 32)
 		(uuid "518cb4f7-eb6c-4022-9f03-a637cd5cf107")
 	)
@@ -18175,6 +18611,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 32)
 		(uuid "6532560a-112e-4b34-ab43-4bb437220cc0")
 	)
@@ -18479,6 +18929,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 41)
 		(uuid "96cfe0e8-1f86-4b79-b115-5b998b2cbd17")
 	)
@@ -18487,6 +18951,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 41)
 		(uuid "e164e6a8-2efc-4737-851a-380b837aab3e")
 	)
@@ -18575,6 +19053,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 42)
 		(uuid "37c14bf5-e615-45ae-8748-a9cbd5a38d2a")
 	)
@@ -18583,6 +19075,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 42)
 		(uuid "6d4cc44a-bcdd-4348-82ff-d50623a0351d")
 	)
@@ -18671,6 +19177,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 43)
 		(uuid "14788b0a-a818-44ee-a303-e7e63182ae27")
 	)
@@ -18679,6 +19199,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 43)
 		(uuid "c15c819c-f1e4-4be5-be8a-128b02644d71")
 	)
@@ -18799,6 +19333,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 44)
 		(uuid "0bcbfeff-4459-476c-8237-6c3fdb2c898c")
 	)
@@ -18807,6 +19355,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 44)
 		(uuid "95fabfff-0496-409c-8aab-bdd97659938d")
 	)
@@ -18935,6 +19497,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 46)
 		(uuid "2e7817ee-2ae4-42ea-9ab4-204170c0fd2f")
 	)
@@ -18943,6 +19519,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 46)
 		(uuid "a7c5b117-58af-4be5-b9e4-aed45e0685c9")
 	)
@@ -19047,6 +19637,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 47)
 		(uuid "4106d4af-76a4-41f2-8b88-76be67e72492")
 	)
@@ -19055,6 +19659,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 47)
 		(uuid "46fe6629-6c24-4d84-850a-5e8c681c5d08")
 	)
@@ -19103,6 +19721,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 48)
 		(uuid "60beca77-1d67-44aa-ac1e-e9850adee10d")
 	)
@@ -19111,6 +19743,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 48)
 		(uuid "e32972f4-f949-4758-a883-838505522b80")
 	)
@@ -19183,6 +19829,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 50)
 		(uuid "54e5e38a-d885-4919-a6c4-566acf218bc7")
 	)
@@ -19207,6 +19867,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 51)
 		(uuid "3cdc5fa6-4ecc-4e0c-9305-90a31f4c425b")
 	)
@@ -19239,6 +19913,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 52)
 		(uuid "76df5d48-381d-4f0c-8f29-65e310cb1e40")
 	)
@@ -19271,6 +19959,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 53)
 		(uuid "799ff2b3-7ad7-4b3f-a831-1b5cca3d62d0")
 	)
@@ -19415,6 +20117,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 58)
 		(uuid "881f3714-5173-476b-8a6a-b4ff8cf29d5e")
 	)
@@ -19455,6 +20171,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 59)
 		(uuid "2f51c3fb-2c19-46a9-90e8-dd1fa4e297fe")
 	)
@@ -19487,6 +20217,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 60)
 		(uuid "deed96a7-ee9b-4839-8d8f-35af43f8da6e")
 	)
@@ -19511,6 +20255,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 61)
 		(uuid "b9676923-a278-4f0d-bcea-998115a783cb")
 	)
@@ -19679,6 +20437,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 70)
 		(uuid "8ed34659-7481-4bce-8e58-a6ddc1ddf08e")
 	)
@@ -19703,6 +20475,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 71)
 		(uuid "9540914a-9dbf-4314-8365-f1313a3bc88d")
 	)
@@ -19727,6 +20513,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 72)
 		(uuid "9a513704-9a06-43a1-9468-200ca4fb44b4")
 	)
@@ -19767,6 +20567,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 73)
 		(uuid "905c34dd-5707-4cc9-8d9e-67f79deff3fa")
 	)
@@ -19799,6 +20613,20 @@
 		(size 1.7)
 		(drill 0.8)
 		(layers "F.Cu" "B.Cu")
+		(tenting
+			(front none)
+			(back none)
+		)
+		(capping none)
+		(covering
+			(front none)
+			(back none)
+		)
+		(plugging
+			(front none)
+			(back none)
+		)
+		(filling none)
 		(net 76)
 		(uuid "93f4e681-b511-450d-a8d1-682f7356d4b1")
 	)
@@ -19820,10 +20648,10 @@
 			(clearance 1)
 		)
 		(min_thickness 0.254)
-		(filled_areas_thickness no)
 		(fill yes
 			(thermal_gap 0.508)
 			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
 		)
 		(polygon
 			(pts
@@ -23945,7 +24773,6 @@
 			(clearance 0.762)
 		)
 		(min_thickness 0.254)
-		(filled_areas_thickness no)
 		(fill yes
 			(thermal_gap 0.508)
 			(thermal_bridge_width 0.508)
@@ -24233,20 +25060,6 @@
 				(xy 147.621169 101.684955) (xy 147.59311 101.667761) (xy 147.54901 101.621895) (xy 147.532944 101.560328)
 				(xy 147.532944 73.707356) (xy 147.546677 73.650153) (xy 147.584883 73.60542) (xy 147.639233 73.582907)
 			)
-		)
-	)
-	(group ""
-		(uuid "8ba6642c-e753-4373-84ae-d88d02500b06")
-		(members "24d0bbbf-7f06-4a1a-b805-416d2160a3d5" "3db1fc1d-630c-4aea-9da7-feedf1bbe102"
-			"88d39813-0d87-4968-990c-123328935e63" "bad738e4-8d48-4794-b041-bd77e72ed9ad"
-			"fb2bb9b7-0c5c-489c-8855-ab45b917e8d5"
-		)
-	)
-	(group ""
-		(uuid "ab0ecc69-d1ba-4e46-84d3-1f4ab1d56b4f")
-		(members "0f9cf0dd-4909-4fcf-adfe-8492d08b6b10" "6ea742d1-9858-41ff-953b-7f9aa4cf2b68"
-			"9efb138f-b88c-4819-ab99-6a9a38a81cfa" "bf66ddde-98bb-494a-8dc6-f5922e3dd8cf"
-			"f40077cb-395a-4af0-9c11-199643b3a486"
 		)
 	)
 	(embedded_fonts no)
